@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-16-claude-fleet-standards-2026-12-16",
+  "provider": "claude",
+  "status": "complete",
+  "branch": "agent/claude/2026-12-16-fleet-standards-2026-12-16",
+  "worktree": "../topography-site-wt-2026-12-16-fleet-standards-2026-12-16",
+  "base_commit": "4441295",
+  "objective": "Close the fleet-standards gaps: root CONTEXT.md with the class declaration, a site check before every land, a clean README, a filled 2026-11-23 handoff, handoff enforcement",
+  "owned_paths": [
+    "tools/site_check.py",
+    "tools/CONTEXT.md",
+    "tests/test_site_check.py",
+    "tests/CONTEXT.md",
+    "CONTEXT.md",
+    "README.md",
+    ".agents/repository-policy.json",
+    ".gitignore",
+    ".agents/handoffs/2026-11-23-claude-site-wording-2026-11-23.md"
+  ],
+  "started": "2026-12-16T13:14:27-05:00",
+  "handoff": ".agents/handoffs/2026-12-16-claude-fleet-standards-2026-12-16.md",
+  "landed": "2026-12-16T13:16:45-05:00"
+}
